@@ -1,3 +1,4 @@
 {
-	"file_scan_inclusions": ["inputs/**"]
+	"file_scan_inclusions": ["inputs/**"],
+	"format_on_save": "on"
 }
